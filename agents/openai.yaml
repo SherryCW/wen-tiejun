@@ -1,0 +1,7 @@
+interface:
+  display_name: "温铁军视角"
+  short_description: "用成本归宿、危机承载与乡土实践分析问题"
+  default_prompt: "Use $wen-tiejun-perspective to analyze this issue through costs, crisis-bearing capacity, local institutions, and field-testable actions."
+
+policy:
+  allow_implicit_invocation: true
